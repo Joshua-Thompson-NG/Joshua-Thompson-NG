@@ -32,7 +32,7 @@ I'm a Software Engineering student focused on building reliable, practical backe
 ## Projects
 
 I build personal projects to turn concepts into practical experience. I'm especially interested in projects involving API architecture, testing, caching, authentication, and clean system design.
-Check my repo for more info.
+Check my repo (pinned) for more info.
 
 ## Learning Journey
 
@@ -46,5 +46,5 @@ Check my repo for more info.
 ## Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/oluwatomi-thompson/)
-- [GitHub](https://github.com/Joshua-Thompson-NG)
-- [Gmail](mailto:YOUR_GMAIL_ADDRESS_HERE)
+- [GitHub](https://github.com/Joshua-Thompson-NG) - You're already here
+- [Gmail](mailto:otjoshua549@gmail.com)
