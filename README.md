@@ -4,7 +4,7 @@
 
 ## Hi, I'm Joshua 👋
 
-I'm a Software Engineering student focused on building reliable, practical backend systems and strengthening my understanding of how software works from request to deployment. I'm actively growing in Python, API development, testing, caching, databases, and system design—while continuing to maintain and improve my frontend skills.
+I'm a Software Engineering student focused on building practical backend systems and strengthening my understanding of how software works. I'm actively growing in Python, API development, testing, caching, databases, and system design—while continuing to maintain and improve my frontend skills.
 
 ## Current Focus
 
